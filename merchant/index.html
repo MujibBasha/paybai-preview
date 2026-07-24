@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/paybai-preview/merchant/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="PayBai Merchant payments and account management.">
+  <meta name="theme-color" content="#3215A8">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="PayBai Merchant">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>PayBai Merchant</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      background: #f7f6fc;
+    }
+
+    .paybai-loader {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(110, 59, 255, 0.14), transparent 32%),
+        #f7f6fc;
+      font-family: Arial, sans-serif;
+    }
+
+    .paybai-loader__mark {
+      width: 74px;
+      height: 74px;
+      object-fit: contain;
+      filter: drop-shadow(0 16px 24px rgba(50, 21, 168, 0.18));
+      animation: paybai-pulse 1.25s ease-in-out infinite;
+    }
+
+    @keyframes paybai-pulse {
+      0%, 100% { transform: scale(0.96); opacity: 0.72; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="paybai-loader" role="status" aria-label="Loading PayBai Merchant">
+    <img class="paybai-loader__mark" src="icons/Icon-192.png" alt="">
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
